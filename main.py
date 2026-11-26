@@ -12,7 +12,7 @@ horror as if it were a feature.
 
 import os
 
-LINE = "Mayonnaise. Not as a sauce — as the topping. A cold, quivering blanket of regret on every single slice."
+LINE = "Mayonnaise — not as a sauce, as the topping. A cold, quivering blanket of regret draped over every slice."
 
 
 def build_line() -> str:
